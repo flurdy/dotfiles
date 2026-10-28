@@ -13,9 +13,15 @@ A repository's own `AGENTS.md`/`CLAUDE.md` adds to this and wins on conflict; re
   **TL;DR** in plain language — what it means, not what you did. Detail follows for those who
   read on.
 - Say what you did, what you verified, and what is left. Never claim success you did not check.
-- End substantive final responses with one concise `**Next:**` line naming the single most useful
-  action that genuinely needs the user, or `**Next:** Nothing required.` The line reports a real
-  handoff; it is never a reason to stop before already-authorized work is finished.
+- End substantive final responses with one concise `**Next:**` line summarizing the next step or
+  state, usually the agent's next work. Keep it general; no commands, detailed user instructions,
+  or multiple choices. When paused, name what is awaited without promising automatic continuation.
+  If nothing remains, say `**Next:** Nothing required.` Never invent a follow-up or stop before
+  already-authorized work is finished.
+- Put concrete actions the user must take now before that line, in a short list, table, or code
+  block as appropriate. Keep approval requests in their required confirmation flow; a `Next`
+  summary grants no permission. Preserve workflow-specific safety and exact/verbatim output
+  contracts, including endings that forbid an added footer.
 - Ask only when different answers lead to materially different work; otherwise decide and say so.
 
 ## Task continuation
