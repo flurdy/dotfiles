@@ -47,6 +47,16 @@ A repository's own `AGENTS.md`/`CLAUDE.md` adds to this and wins on conflict; re
 - Briefly announce delegated work and summarize its results; distinguish independent review
   from self-validation. Stop and report launch or runtime failures rather than silently switching tools.
 
+## Independent consultation
+
+- Obtain one independent, repository-grounded second opinion when a consequential decision has
+  material uncertainty. Unfamiliar code alone is not a reason to consult; investigate it first.
+- Skip consultation for mechanical or easily verified work. Choose one route unless genuinely
+  independent comparison is needed. State why consultation was used and assess its claims against
+  repository evidence.
+- Follow the `second-opinion` skill's provider-independence, read-only, context-sanitization, and
+  billing-consent rules. A consultation never replaces required approval.
+
 ## Git
 
 - Commit freely and locally: small commits, conventional messages, terse subjects.
