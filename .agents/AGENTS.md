@@ -90,6 +90,22 @@ A repository's own `AGENTS.md`/`CLAUDE.md` adds to this and wins on conflict; re
 - Never switch my active Kubernetes context; pass `--context` explicitly and treat production as
   read-only unless told otherwise.
 
+## Scripts
+
+- Reuse a documented Make target, project script or helper before writing an equivalent inline
+  program. A Make target is an entry point: keep its recipe short and call a script for real logic.
+- Inline code (`bash -c`, heredocs, `python -c`, `node -e`, …) is for small probes such as a `jq`
+  filter or a short loop. Past 15 nonblank lines, or sooner for nested control flow, awkward
+  quoting, retries, repeated use or logic worth testing, write a named file. Never compress code
+  onto fewer lines to stay under the limit.
+- Shell for simple orchestration; Python when structured data, state or subprocess control would
+  make shell fragile. A repository's own language and runtime conventions win.
+- Reusable automation lives beside its owning component, optionally behind a thin Make target.
+  One-off scripts go under an ignored `.artifacts/`; do not commit them or add targets for them.
+- A script file grants no extra authority: writing and running it need the same scope and approvals
+  as its commands. In read-only or guarded sessions, reuse existing tooling or simplify the probe;
+  never use temporary files to get around a guard.
+
 ## Code and documentation
 
 - Read a skill's `SKILL.md` before invoking it; do not improvise arguments.
