@@ -28,6 +28,13 @@
         "effectiveUntil": null
       }
     ],
+    "pi-claude-cli/claude-fable-5-2": [
+      {
+        "billing": "subscription",
+        "effectiveFrom": "2026-11-15T19:30:23Z",
+        "effectiveUntil": null
+      }
+    ],
     "anthropic/claude-fable-5": [
       {
         "billing": "metered",
@@ -172,6 +179,13 @@
       {
         "billing": "subscription",
         "effectiveFrom": "2026-10-01T18:07:04Z",
+        "effectiveUntil": null
+      }
+    ],
+    "openai-codex/gpt-6.1-terra": [
+      {
+        "billing": "subscription",
+        "effectiveFrom": "2026-11-15T19:30:23Z",
         "effectiveUntil": null
       }
     ],
@@ -354,6 +368,27 @@
       {
         "billing": "metered",
         "effectiveFrom": "2026-09-22T02:02:54Z",
+        "effectiveUntil": null
+      }
+    ],
+    "openrouter/mistralai/mistral-large-4-0": [
+      {
+        "billing": "metered",
+        "effectiveFrom": "2026-11-15T19:30:23Z",
+        "effectiveUntil": null
+      }
+    ],
+    "openrouter/qwen/qwen3.8-max-0902": [
+      {
+        "billing": "metered",
+        "effectiveFrom": "2026-11-15T19:30:23Z",
+        "effectiveUntil": null
+      }
+    ],
+    "openrouter/~google/gemini-pro-latest": [
+      {
+        "billing": "metered",
+        "effectiveFrom": "2026-11-15T19:30:23Z",
         "effectiveUntil": null
       }
     ]
