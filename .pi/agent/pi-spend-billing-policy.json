@@ -189,6 +189,20 @@
         "effectiveUntil": null
       }
     ],
+    "openai-codex/gpt-6.2-sol": [
+      {
+        "billing": "subscription",
+        "effectiveFrom": "2026-11-20T13:21:07Z",
+        "effectiveUntil": null
+      }
+    ],
+    "openai-codex/gpt-6.2-astra": [
+      {
+        "billing": "subscription",
+        "effectiveFrom": "2026-11-20T13:21:07Z",
+        "effectiveUntil": null
+      }
+    ],
     "openai-codex/gpt-6-sol-pro": [
       {
         "billing": "subscription",

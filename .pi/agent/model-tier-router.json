@@ -11,6 +11,8 @@
     "openai-codex/gpt-6.1-terra": { "metered": false },
     "openai-codex/gpt-6.1-sol": { "metered": false },
     "openai-codex/gpt-6-astra": { "metered": false },
+    "openai-codex/gpt-6.2-sol": { "metered": false },
+    "openai-codex/gpt-6.2-astra": { "metered": false },
     "pi-claude-cli/claude-haiku-5-5": { "metered": false },
     "pi-claude-cli/claude-sonnet-5-5": { "metered": false },
     "pi-claude-cli/claude-opus-5-5": { "metered": false },
@@ -44,7 +46,8 @@
       "selection": "weighted-random",
       "candidates": [
         { "model": "openai-codex/gpt-6.1-terra", "weight": 1, "enabled": true },
-        { "model": "openai-codex/gpt-6.1-sol", "weight": 2, "enabled": true },
+        { "model": "openai-codex/gpt-6.1-sol", "weight": 2, "enabled": false },
+        { "model": "openai-codex/gpt-6.2-sol", "weight": 2, "enabled": true },
         { "model": "pi-claude-cli/claude-sonnet-5-5", "weight": 3, "thinking": "xhigh", "enabled": true },
         { "model": "pi-claude-cli/claude-opus-5-5", "weight": 5, "enabled": true }
       ]
@@ -54,8 +57,10 @@
       "thinking": "high",
       "selection": "weighted-random",
       "candidates": [
-        { "model": "openai-codex/gpt-6-astra", "weight": 2, "thinking": "high", "enabled": true },
+        { "model": "openai-codex/gpt-6-astra", "weight": 2, "thinking": "high", "enabled": false },
+        { "model": "openai-codex/gpt-6.2-astra", "weight": 2, "thinking": "high", "enabled": true },
         { "model": "openai-codex/gpt-6.1-sol", "weight": 1, "thinking": "xhigh", "enabled": false },
+        { "model": "openai-codex/gpt-6.2-sol", "weight": 1, "thinking": "xhigh", "enabled": false },
         { "model": "pi-claude-cli/claude-opus-5-5", "weight": 4, "thinking": "xhigh", "enabled": true },
         { "model": "pi-claude-cli/claude-fable-5-1", "weight": 3, "thinking": "high", "enabled": true }
       ]

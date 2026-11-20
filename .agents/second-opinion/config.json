@@ -44,7 +44,7 @@
   },
   "subscriptionRoutes": {
     "claude": ["opus", "fable"],
-    "codex": ["gpt-6-astra", "gpt-6.1-sol"]
+    "codex": ["gpt-6-astra", "gpt-6.1-sol", "gpt-6.2-astra", "gpt-6.2-sol"]
   },
   "profiles": {
     "focused": {
@@ -65,7 +65,7 @@
           "kind": "local",
           "agent": "codex",
           "enabled": true,
-          "model": "gpt-6-astra",
+          "model": "gpt-6.2-astra",
           "role": "independent review"
         }
       ],
@@ -182,7 +182,7 @@
           "kind": "local",
           "agent": "codex",
           "enabled": true,
-          "model": "gpt-6.1-sol",
+          "model": "gpt-6.2-sol",
           "effort": "xhigh",
           "role": "implementation verification"
         },
@@ -191,7 +191,7 @@
           "kind": "local",
           "agent": "codex",
           "enabled": true,
-          "model": "gpt-6-astra",
+          "model": "gpt-6.2-astra",
           "effort": "high",
           "role": "architecture verification"
         },
