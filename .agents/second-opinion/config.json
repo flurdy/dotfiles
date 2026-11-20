@@ -101,6 +101,16 @@
           "maxOutputTokens": 32000
         },
         {
+          "id": "gemini-neon",
+          "kind": "openrouter",
+          "enabled": true,
+          "model": "openrouter/google/gemini-4-neon",
+          "vendor": "Google",
+          "role": "frontier critique",
+          "effort": "high",
+          "maxOutputTokens": 32000
+        },
+        {
           "id": "grok",
           "kind": "openrouter",
           "enabled": true,
@@ -205,10 +215,10 @@
           "effort": "high"
         },
         {
-          "id": "gemini-pro",
+          "id": "gemini-carbon",
           "kind": "openrouter",
           "enabled": true,
-          "model": "openrouter/~google/gemini-pro-latest",
+          "model": "openrouter/google/gemini-4-carbon",
           "vendor": "Google",
           "role": "frontier critique",
           "effort": "high"
