@@ -164,6 +164,43 @@
         "defaultTimeoutSeconds": 600
       }
     },
+    "flash": {
+      "enabled": true,
+      "quorum": 2,
+      "consensusQuorum": 2,
+      "routes": [
+        {
+          "id": "gemini-flash",
+          "kind": "openrouter",
+          "enabled": true,
+          "model": "openrouter/~google/gemini-flash-latest",
+          "vendor": "Google",
+          "role": "fast critique"
+        },
+        {
+          "id": "deepseek-flash",
+          "kind": "openrouter",
+          "enabled": true,
+          "model": "openrouter/~deepseek/deepseek-flash-latest",
+          "vendor": "DeepSeek",
+          "role": "fast technical verification"
+        },
+        {
+          "id": "glm-flash",
+          "kind": "openrouter",
+          "enabled": true,
+          "model": "openrouter/~z-ai/glm-flash-latest",
+          "vendor": "Z.ai",
+          "role": "fast independent reasoning"
+        }
+      ],
+      "limits": {
+        "maxParallel": 3,
+        "maxPromptBytes": 65536,
+        "maxOutputTokensPerModel": 8000,
+        "defaultTimeoutSeconds": 300
+      }
+    },
     "premium": {
       "enabled": true,
       "quorum": 3,
