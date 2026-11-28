@@ -1,4 +1,4 @@
 {
-  "defaultModel": "openai-codex/gpt-6.1-sol",
+  "defaultModel": "openai-codex/gpt-6.2-sol",
   "defaultThinking": "high"
 }
